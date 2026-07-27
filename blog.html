@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Inter_18pt-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>blog</title>
+		<script type="module" crossorigin="" src="./js/blog.js?v=1785158729255"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/header.js?v=1785158729255">
+		<link rel="modulepreload" crossorigin="" href="./js/main.js?v=1785158729255">
+		<link rel="modulepreload" crossorigin="" href="./js/watcher.js?v=1785158729255">
+		<link rel="modulepreload" crossorigin="" href="./js/articles.js?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/header.css?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/main.css?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/articles.css?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/blog.css?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/properties.css?v=1785158729255">
+		<link rel="stylesheet" crossorigin="" href="./css/say.css?v=1785158729255">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="1" class="header">
+				<div class="header__container">
+					<!-- Mobile burger (visible < 992px, positioned left) -->
+					<button type="button" data-fls-menu="" class="header__burger icon-menu">
+						<span></span>
+					</button>
+					<!-- Logo: left on desktop, centered on mobile -->
+					<a href="#" class="header__logo">REALSTATE</a>
+					<!-- Desktop navigation (hidden on mobile, menu slides from left) -->
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item menu__item--parent">
+									<a href="#" class="menu__link">explore</a>
+									<button type="button" class="menu__arrow"></button>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Collections</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Contact</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!-- Actions: user + CTA (CTA hidden on mobile) -->
+					<div class="header__actions">
+						<a href="#" class="header__user" aria-label="User profile">
+							<svg class="header__user-icon" width="21" height="21" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<circle cx="12" cy="8" r="4" stroke="#3B414D" stroke-width="1.5" fill="none"></circle>
+								<path d="M4 21C4 17.6863 7.13401 15 12 15C16.866 15 20 17.6863 20 21" stroke="#3B414D" stroke-width="1.5" stroke-linecap="round" fill="none"></path>
+							</svg>
+						</a>
+						<a href="#" class="header__button">Explore Now</a>
+					</div>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-blog="" class="blog">
+					<section class="blog__hero hero-blog">
+						<div class="hero-blog__container">
+							<div class="hero-blog__blockhead">
+								<span class="hero-blog__label">News</span>
+								<h1 class="hero-blog__title">Stay Updated RealState latest news & insights</h1>
+								<div class="hero-blog__text">
+									<p>
+										We understand importance of staying updated with the latest trends and insight in
+						the realState market.
+									</p>
+								</div>
+							</div>
+							<div class="hero-blog__picture">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/blog/blogbg-600.webp" type="image/webp">
+									<img alt="" class="hero-blog__image" src="./assets/img/blog/blogbg.webp">
+								</picture>
+							</div>
+						</div>
+					</section>
+					<section data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.35" data-fls-articles="" class="articles">
+						<div class="articles__container">
+							<div data-fls-tabs="" class="articles__top">
+								<div class="articles__head head-article">
+									<h2 class="head-article__title">
+										Latest News: Property
+										<br>
+										Insights & Inspiration
+									</h2>
+									<nav data-fls-tabs-titles="" class="head-article__tabs-navigation">
+										<button type="button" class="head-article__tabs-title --tab-active">All Articles</button>
+										<button type="button" class="head-article__tabs-title">Home Inspiration</button>
+										<button type="button" class="head-article__tabs-title">Unique Homes</button>
+										<button type="button" class="head-article__tabs-title">Most rated</button>
+									</nav>
+								</div>
+								<div class="articles__tabs tabs">
+									<div data-fls-tabs-body="" class="tabs__content">
+										<div class="tabs__body">
+											<div class="article__body">
+												<article class="article__item item-article">
+													<div class="item-article__picture">
+														<a href="#" class="item-article__link-image">
+															<picture>
+																<img alt="article image" class="item-article__image" src="./assets/img/articles/article01.webp">
+															</picture>
+														</a>
+														<span class="item-article__baige">Decoration</span>
+													</div>
+													<div class="item-article__content">
+														<a href="#" class="item-article__link-title">
+															<h3 class="item-article__title">Have the best style for your kitchen: modern & classic</h3>
+														</a>
+														<div class="item-article__text">
+															<p>
+																Lorem Ipsum is simply dummy text of the printing and typesetting
+											industry. Lorem Ipsum ha
+															</p>
+														</div>
+													</div>
+												</article>
+												<article class="article__item item-article">
+													<div class="item-article__picture">
+														<a href="#" class="item-article__link-image">
+															<picture>
+																<img alt="article image" class="item-article__image" src="./assets/img/articles/article02.webp">
+															</picture>
+														</a>
+														<span class="item-article__baige">Purchase</span>
+													</div>
+													<div class="item-article__content">
+														<a href="#" class="item-article__link-title">
+															<h3 class="item-article__title">How to buy a house: step to buying a house for the first time</h3>
+														</a>
+														<div class="item-article__text">
+															<p>
+																Lorem Ipsum is simply dummy text of the printing and typesetting
+											industry. Lorem Ipsum ha
+															</p>
+														</div>
+													</div>
+												</article>
+											</div>
+										</div>
+										<div class="tabs__body">
+											<div class="article__body"><!-- картки для Home Inspiration --></div>
+										</div>
+										<div class="tabs__body">
+											<div class="article__body"><!-- картки для Unique Homes --></div>
+										</div>
+										<div class="tabs__body">
+											<div class="article__body"><!-- картки для Most rated --></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.3" class="explore-properties">
+						<div class="explore-properties__container">
+							<div data-fls-properties="" class="properties">
+								<div class="properties__body body-properties">
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+									<div class="body-properties__item">
+										<div class="body-properties__picture">
+											<a href="#" class="body-properties__link-image">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/properties/properties04-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/properties/properties04-1200.webp" type="image/webp">
+													<img alt="properties image" class="body-properties__image" src="./assets/img/properties/properties04.webp">
+												</picture>
+											</a>
+											<span class="body-properties__baige">$1790/Month</span>
+										</div>
+										<div class="body-properties__content content-body">
+											<div class="content-body__top">
+												<h3 class="content-body__title">Indah Villa</h3>
+												<div class="content-body__rating">
+													<span class="--icon-seller"></span>
+													<span>4.7</span>
+												</div>
+											</div>
+											<div class="content-body__text">
+												<p>Lorem Ipsum is simply dummy ...</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2" data-fls-say="" class="say">
+						<div class="say__wrapper">
+							<div class="say__blockhead blockhead-say">
+								<span class="blockhead-say__icon --icon-falling-star"></span>
+								<h2 class="blockhead-say__title">
+									What they
+									<span>say</span>
+									About us
+								</h2>
+								<div class="blockhead-say__text">
+									<p>
+										Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
+						Ipsum has been the industry's standard dummy text ever since the 1500s, when an
+						unknown printer took a galley of type and scrambled it to make a type specimen
+						book.
+									</p>
+								</div>
+							</div>
+							<div class="say__body body-say">
+								<div class="body-say__item">
+									<picture>
+										<img class="body-say__image" alt="Image" src="./assets/img/say/say01.webp">
+									</picture>
+								</div>
+								<div class="body-say__item item-say item-say--green">
+									<div class="item-say__header">
+										<div class="item-say__avatar">
+											<picture>
+												<img alt="Image" src="./assets/img/say/say-avatar.webp">
+											</picture>
+										</div>
+										<div class="item-say__name">
+											<h4 class="item-say__name-title">Jhone lim</h4>
+										</div>
+									</div>
+									<span class="item-say__icon item-say__icon--white --icon-dots"></span>
+									<div class="item-say__text">
+										<p>
+											Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+							Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+										</p>
+									</div>
+									<span class="item-say__icon item-say__icon--white --icon-dots"></span>
+								</div>
+								<div class="body-say__item">
+									<picture>
+										<img class="body-say__image" alt="Image" src="./assets/img/say/say02.webp">
+									</picture>
+								</div>
+								<div class="body-say__item item-say item-say--yellow">
+									<div class="item-say__header">
+										<div class="item-say__avatar">
+											<picture>
+												<img alt="Image" src="./assets/img/say/say-avatar.webp">
+											</picture>
+										</div>
+										<div class="item-say__name">
+											<h4 class="item-say__name-title item-say__name-title--green">Jhone lim</h4>
+										</div>
+									</div>
+									<span class="item-say__icon --icon-dots"></span>
+									<div class="item-say__text item-say__text--green">
+										<p>
+											Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+							Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+										</p>
+									</div>
+									<span class="item-say__icon --icon-dots"></span>
+								</div>
+								<div class="body-say__item item-say item-say--yellow">
+									<div class="item-say__header">
+										<div class="item-say__avatar">
+											<picture>
+												<img alt="Image" src="./assets/img/say/say-avatar.webp">
+											</picture>
+										</div>
+										<div class="item-say__name">
+											<h4 class="item-say__name-title item-say__name-title--green">Jhone lim</h4>
+										</div>
+									</div>
+									<span class="item-say__icon --icon-dots"></span>
+									<div class="item-say__text item-say__text--green">
+										<p>
+											Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+							Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+										</p>
+									</div>
+									<span class="item-say__icon --icon-dots"></span>
+								</div>
+								<div class="body-say__item">
+									<picture>
+										<img class="body-say__image" alt="Image" src="./assets/img/say/say03.webp">
+									</picture>
+								</div>
+								<div class="body-say__item item-say item-say--green">
+									<div class="item-say__header">
+										<div class="item-say__avatar">
+											<picture>
+												<img alt="Image" src="./assets/img/say/say-avatar.webp">
+											</picture>
+										</div>
+										<div class="item-say__name">
+											<h4 class="item-say__name-title">Jhone lim</h4>
+										</div>
+									</div>
+									<span class="item-say__icon item-say__icon--white --icon-dots"></span>
+									<div class="item-say__text">
+										<p>
+											Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+							Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+										</p>
+									</div>
+									<span class="item-say__icon item-say__icon--white --icon-dots"></span>
+								</div>
+								<div class="body-say__item">
+									<picture>
+										<img class="body-say__image" alt="Image" src="./assets/img/say/say04.webp">
+									</picture>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" class="footer__marquee" data-fls-marquee-speed="1000">
+					<span>REAL STATE</span>
+					<span>REAL STATE</span>
+					<span>REAL STATE</span>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<h2 class="top-footer__title">Interested to purchase your home?</h2>
+						<a href="mailto:RealState@Contact.com" class="top-footer__mail">RealState@Contact.com</a>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__column">
+							<a href="#" class="bottom-footer__logo">
+								<img src="./assets/img/logo-footer.svg" alt="Image">
+							</a>
+							<div class="bottom-footer__text">
+								<p>
+									Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
+						Ipsum has been the
+								</p>
+							</div>
+							<div class="bottom-footer__links">
+								<a href="#" class="bottom-footer__link --icon-location">Clifornia, United State</a>
+								<a href="tel:+1292210239" class="bottom-footer__link --icon-phone">Phone :+1 292-210-239</a>
+							</div>
+						</div>
+						<div class="bottom-footer__lists">
+							<div class="bottom-footer__column">
+								<h3 class="bottom-footer__label">Company</h3>
+								<ul class="bottom-footer__list">
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">About</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Listing Page</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Agent</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Contact</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Contact</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Blog</a>
+									</li>
+								</ul>
+							</div>
+							<div class="bottom-footer__column">
+								<h3 class="bottom-footer__label">Ressource</h3>
+								<ul class="bottom-footer__list">
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Privacy Policy</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Terms</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">License</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

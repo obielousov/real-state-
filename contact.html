@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Inter_18pt-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>contact</title>
+		<script type="module" crossorigin="" src="./js/contact.js?v=1785158729253"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/header.js?v=1785158729253">
+		<link rel="modulepreload" crossorigin="" href="./js/main.js?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/header.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/main.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/contact.css?v=1785158729253">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="1" class="header">
+				<div class="header__container">
+					<!-- Mobile burger (visible < 992px, positioned left) -->
+					<button type="button" data-fls-menu="" class="header__burger icon-menu">
+						<span></span>
+					</button>
+					<!-- Logo: left on desktop, centered on mobile -->
+					<a href="#" class="header__logo">REALSTATE</a>
+					<!-- Desktop navigation (hidden on mobile, menu slides from left) -->
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item menu__item--parent">
+									<a href="#" class="menu__link">explore</a>
+									<button type="button" class="menu__arrow"></button>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Collections</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Contact</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!-- Actions: user + CTA (CTA hidden on mobile) -->
+					<div class="header__actions">
+						<a href="#" class="header__user" aria-label="User profile">
+							<svg class="header__user-icon" width="21" height="21" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<circle cx="12" cy="8" r="4" stroke="#3B414D" stroke-width="1.5" fill="none"></circle>
+								<path d="M4 21C4 17.6863 7.13401 15 12 15C16.866 15 20 17.6863 20 21" stroke="#3B414D" stroke-width="1.5" stroke-linecap="round" fill="none"></path>
+							</svg>
+						</a>
+						<a href="#" class="header__button">Explore Now</a>
+					</div>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-contact="" class="contact">
+					<div class="contact__container">
+						<div class="contact__form form-contact">
+							<div class="form-contact__header">
+								<h1 class="form-contact__title">Chat to our team</h1>
+								<div class="form-contact__text">
+									<p>
+										Need help with something? want a demo? Get in touch with our friendly team and
+						we”ll get in touch within 1 hour.
+									</p>
+								</div>
+							</div>
+							<form action="#" class="form-contact__form form">
+								<div class="form__inputs">
+									<div class="form__row">
+										<label class="form__label" for="name">Name</label>
+										<input id="name" placeholder="Your name" type="text" class="form__input">
+									</div>
+									<div class="form__row">
+										<label class="form__label" for="mail">Email</label>
+										<input id="mail" required placeholder="you@company.com" type="text" class="form__input">
+									</div>
+									<div class="form__row">
+										<label class="form__label" for="phone">Phone number</label>
+										<input id="phone" required placeholder="+1 (555) 000-0000" type="tel" class="form__input">
+									</div>
+									<div class="form__row">
+										<label class="form__label" for="textarea">How can we help?</label>
+										<textarea rows="10" id="textarea" placeholder="Tell us a little about the project..." class="form__input" name="user-text"></textarea>
+									</div>
+								</div>
+								<div class="form__bottom">
+									<h3 class="form__title">Im a ...</h3>
+									<div data-fls-radio="" class="form__options options options_card">
+										<label class="options__item">
+											<input class="options__input" checked type="radio" value="buyer" name="user-type">
+											<div class="options__card">
+												<div class="options__icon-box --icon-user"></div>
+												<div class="options__content">
+													<span class="options__title">Buyer</span>
+													<span class="options__desc">Someone who wants to buy a property</span>
+												</div>
+											</div>
+										</label>
+										<label class="options__item">
+											<input class="options__input" type="radio" value="seller" name="user-type">
+											<div class="options__card">
+												<div class="options__icon-box --icon-home"></div>
+												<div class="options__content">
+													<span class="options__title">Seller</span>
+													<span class="options__desc">Someone who wants to list a property</span>
+												</div>
+											</div>
+										</label>
+									</div>
+								</div>
+								<button class="form__button" type="submit">Send</button>
+							</form>
+						</div>
+						<div class="contact__media">
+							<div class="contact__picture">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/contact/contact01-600.webp" type="image/webp">
+									<img class="contact__image" alt="" src="./assets/img/contact/contact01.webp">
+								</picture>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div data-fls-marquee="" class="footer__marquee" data-fls-marquee-speed="1000">
+					<span>REAL STATE</span>
+					<span>REAL STATE</span>
+					<span>REAL STATE</span>
+				</div>
+				<div class="footer__container">
+					<div class="footer__top top-footer">
+						<h2 class="top-footer__title">Interested to purchase your home?</h2>
+						<a href="mailto:RealState@Contact.com" class="top-footer__mail">RealState@Contact.com</a>
+					</div>
+					<div class="footer__bottom bottom-footer">
+						<div class="bottom-footer__column">
+							<a href="#" class="bottom-footer__logo">
+								<img src="./assets/img/logo-footer.svg" alt="Image">
+							</a>
+							<div class="bottom-footer__text">
+								<p>
+									Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
+						Ipsum has been the
+								</p>
+							</div>
+							<div class="bottom-footer__links">
+								<a href="#" class="bottom-footer__link --icon-location">Clifornia, United State</a>
+								<a href="tel:+1292210239" class="bottom-footer__link --icon-phone">Phone :+1 292-210-239</a>
+							</div>
+						</div>
+						<div class="bottom-footer__lists">
+							<div class="bottom-footer__column">
+								<h3 class="bottom-footer__label">Company</h3>
+								<ul class="bottom-footer__list">
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">About</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Listing Page</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Agent</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Contact</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Contact</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Blog</a>
+									</li>
+								</ul>
+							</div>
+							<div class="bottom-footer__column">
+								<h3 class="bottom-footer__label">Ressource</h3>
+								<ul class="bottom-footer__list">
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Privacy Policy</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">Terms</a>
+									</li>
+									<li class="bottom-footer__item">
+										<a href="#" class="bottom-footer__link-item">License</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

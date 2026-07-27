@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/PlusJakartaSans-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Inter_18pt-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Login</title>
+		<script type="module" crossorigin="" src="./js/login.js?v=1785158729253"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/header.js?v=1785158729253">
+		<link rel="modulepreload" crossorigin="" href="./js/slider.js?v=1785158729253">
+		<link rel="modulepreload" crossorigin="" href="./js/auth.js?v=1785158729253">
+		<link rel="modulepreload" crossorigin="" href="./js/formrow.js?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/header.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/slider.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/auth.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/formrow.css?v=1785158729253">
+		<link rel="stylesheet" crossorigin="" href="./css/login.css?v=1785158729253">
+	</head>
+	<body>
+		<div class="auth">
+			<header data-fls-header="" data-fls-header-scroll="1" class="header">
+				<div class="header__container">
+					<!-- Mobile burger (visible < 992px, positioned left) -->
+					<button type="button" data-fls-menu="" class="header__burger icon-menu">
+						<span></span>
+					</button>
+					<!-- Logo: left on desktop, centered on mobile -->
+					<a href="#" class="header__logo">REALSTATE</a>
+					<!-- Desktop navigation (hidden on mobile, menu slides from left) -->
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item menu__item--parent">
+									<a href="#" class="menu__link">explore</a>
+									<button type="button" class="menu__arrow"></button>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Collections</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Contact</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!-- Actions: user + CTA (CTA hidden on mobile) -->
+					<div class="header__actions">
+						<a href="#" class="header__user" aria-label="User profile">
+							<svg class="header__user-icon" width="21" height="21" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<circle cx="12" cy="8" r="4" stroke="#3B414D" stroke-width="1.5" fill="none"></circle>
+								<path d="M4 21C4 17.6863 7.13401 15 12 15C16.866 15 20 17.6863 20 21" stroke="#3B414D" stroke-width="1.5" stroke-linecap="round" fill="none"></path>
+							</svg>
+						</a>
+						<a href="#" class="header__button">Explore Now</a>
+					</div>
+				</div>
+			</header>
+			<div class="auth__body">
+				<div class="auth__form">
+					<section data-fls-login="" class="login">
+						<div data-fls-authhead="" class="auth-head">
+							<a href="index.html" class="auth-head__link-logo">
+								<img src="./assets/img/logo.svg" alt="" class="auth-head__logo">
+							</a>
+							<div class="auth-head__content">
+								<div class="auth-head__text">
+									<p>Already have an account ?</p>
+								</div>
+								<a href="#" class="auth-head__link">Sign In</a>
+							</div>
+						</div>
+						<div class="login__wrapper">
+							<div class="login__form form-login">
+								<div data-fls-authhero="" class="auth-hero">
+									<span class="auth-hero__icon --icon-user"></span>
+									<h1 class="auth-hero__title">Login</h1>
+									<div class="auth-hero__text">
+										<p>Enter your details to login.</p>
+									</div>
+								</div>
+								<div class="form-login__body">
+									<form action="#" class="form-login__form form">
+										<div class="form__inputs">
+											<div data-fls-formrow="" class="form__row">
+												<label for="mail" class="form__label">Email adress</label>
+												<div class="form__input-wrapper">
+													<input id="mail" name="user-mail" type="email" placeholder="Enter your email" class="form__input">
+												</div>
+											</div>
+											<div data-fls-formrow="" class="form__row">
+												<label for="password" class="form__label">Password</label>
+												<div class="form__input-wrapper">
+													<input id="password" name="user-password" type="password" placeholder="●●●●●" class="form__input">
+													<button type="button" class="form__eye --icon-eye" data-fls-formrow-eye="" aria-label="Toggle password visibility"></button>
+												</div>
+											</div>
+											<a href="#" class="form__link-password">Forgot password?</a>
+										</div>
+										<button type="submit" data-fls-authbutton="" class="auth-button">Login</button>
+									</form>
+								</div>
+								<div class="form-login__divider">
+									<p>or</p>
+								</div>
+								<div class="form-login__bottom">
+									<a href="#" class="form-login__sing-up">
+										<span>
+											<img src="./assets/img/google.svg" alt="Image">
+										</span>
+										Sign in with Google
+									</a>
+									<a href="#" class="form-login__sing-up">
+										<span>
+											<img src="./assets/img/apple.svg" alt="Image">
+										</span>
+										Sign in with Apple
+									</a>
+								</div>
+								<div data-fls-authfooter="" class="auth-footer">
+									<div class="auth-footer__copyrights">
+										<p>©RealState 2024. All Rights Reserved</p>
+									</div>
+									<a href="#" class="auth-footer__link">Privacy Policy</a>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+				<div class="auth__billboard">
+					<div data-fls-billboard="" class="billboard">
+						<div class="billboard__picture">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/auth/authbg-600.webp" type="image/webp">
+								<img class="billboard__image" alt="Image" src="./assets/img/auth/authbg.webp">
+							</picture>
+						</div>
+						<div class="billboard__content">
+							<a href="index.html" class="billboard__link">Go to webite</a>
+							<div data-fls-slider="" class="billboard__slider swiper">
+								<div class="billboard swiper-wrapper">
+									<div class="billboard__slide swiper-slide">
+										<p class="billboard__quote">
+											" Real estate cannot be lost or stolen, nor can it be carried away. Purchased with
+						common sense, paid for in full, and managed with reasonable care, it is about the
+						safest investment in the world.”
+										</p>
+										<p class="billboard__author">Franklin D. Roosevelt</p>
+									</div>
+									<div class="billboard__slide swiper-slide">
+										<p class="billboard__quote">
+											" Real estate cannot be lost or stolen, nor can it be carried away. Purchased with
+						common sense, paid for in full, and managed with reasonable care, it is about the
+						safest investment in the world.”
+										</p>
+										<p class="billboard__author">Franklin D. Roosevelt</p>
+									</div>
+									<div class="billboard__slide swiper-slide">
+										<p class="billboard__quote">
+											" Real estate cannot be lost or stolen, nor can it be carried away. Purchased with
+						common sense, paid for in full, and managed with reasonable care, it is about the
+						safest investment in the world.”
+										</p>
+										<p class="billboard__author">Franklin D. Roosevelt</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
