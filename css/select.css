@@ -2,6 +2,7 @@
 .select {
   min-width: 0;
   position: relative;
+  z-index: 6;
 }
 .select__body {
   position: relative;

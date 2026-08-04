@@ -2,9 +2,21 @@
 .login {
   display: flex;
   flex-direction: column;
+  min-height: 100%;
 }
 .login__wrapper {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+.login__form {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
   padding-inline: clamp(0.9375rem, -0.5398rem + 7.3864vw, 5rem); /* 80/15>1200-320 */
+}
+.login .auth-footer {
+  margin-top: auto;
 }
 
 .form-login__divider {

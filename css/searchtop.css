@@ -28,6 +28,8 @@
 }
 .searchtop__row {
   animation: searchtop-appear 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+  position: relative;
+  z-index: 6;
   display: flex;
   justify-content: space-between;
   align-items: center;
