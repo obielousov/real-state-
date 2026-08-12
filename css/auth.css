@@ -22,13 +22,14 @@
   position: absolute;
   top: 0.9375rem;
   right: 0.9375rem;
-  z-index: 2;
+  z-index: 5;
   padding-block: 0.625rem;
   padding-inline: 1.4375rem;
   color: var(--green-color);
   background-color: var(--white-color);
   border: 0.0625rem solid var(--green-color);
   border-radius: 6.25rem;
+  pointer-events: all;
   transition: background-color 0.5s, color 0.5s;
 }
 .billboard__slider {
@@ -205,6 +206,6 @@
 @media (any-hover: hover), (pointer: fine) {
   html:not([data-fls-touch]) .billboard__link:hover {
     background-color: var(--muted-green-color);
-    color: var(--white-color);
+    color: var(--yellow-color);
   }
 }

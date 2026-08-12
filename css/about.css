@@ -51,6 +51,8 @@
 }
 .hero-about__image {
   animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.hero-about__image img {
   width: 100%;
   height: 100%;
   object-fit: cover;

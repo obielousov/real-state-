@@ -52,8 +52,9 @@
   cursor: pointer;
   transition: opacity 0.2s;
 }
-.searchtop__searchfilter .--icon-seller {
-  font-size: 1.5rem;
+.searchtop__searchfilter svg {
+  width: 1.5rem;
+  height: 1.5rem;
   color: var(--yellow-color);
 }
 

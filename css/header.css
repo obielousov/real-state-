@@ -401,11 +401,8 @@ html[data-fls-menu-open] .header__burger::after {
   width: clamp(2rem, 1.5526rem + 2.2371vw, 2.625rem); /* 42/32>767-320 */
   height: clamp(2rem, 1.5526rem + 2.2371vw, 2.625rem); /* 42/32>767-320 */
   border-radius: 50%;
-  border: 0.09375rem solid #3b414d;
-  transition: border-color 0.3s ease;
-}
-.header__user-icon {
-  transition: stroke 0.3s ease;
+  border: 0.09375rem solid var(--green-color);
+  transition: background-color 0.5s, border-color 0.5s, color 0.5s;
 }
 
 .header__button {
@@ -424,7 +421,7 @@ html[data-fls-menu-open] .header__burger::after {
   letter-spacing: 0.016rem;
   color: var(--green-color);
   white-space: nowrap;
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  transition: color 0.5s, background-color 0.5s;
 }
 .header__button:active {
   transform: translateY(0);
@@ -538,7 +535,7 @@ html[data-fls-menu-open] .header__burger::after {
   transition: font-size 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 [data-fls-header-scroll] .header__button {
-  transition: padding 0.4s cubic-bezier(0.25, 0.1, 0.25, 1), font-size 0.4s cubic-bezier(0.25, 0.1, 0.25, 1), min-height 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+  transition: color 0.5s, background-color 0.5s, padding 0.4s cubic-bezier(0.25, 0.1, 0.25, 1), font-size 0.4s cubic-bezier(0.25, 0.1, 0.25, 1), min-height 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 [data-fls-header-scroll].--header-scroll {
   position: sticky;
@@ -731,16 +728,6 @@ html[data-fls-menu-open] .header__burger::after {
   }
 }
 @media (any-hover: hover){
-  .header__user:hover {
-    border-color: var(--green-color);
-  }
-  .header__user:hover .header__user-icon {
-    stroke: var(--green-color);
-  }
-  .header__button:hover {
-    background-color: #ffe54d;
-    transform: translateY(-0.0625rem);
-  }
   .menu__link:hover {
     color: var(--green-color);
   }
@@ -758,5 +745,16 @@ html[data-fls-menu-open] .header__burger::after {
   .submenu__link:hover {
     background-color: var(--light-gray-color);
     color: var(--green-color);
+  }
+}
+@media (any-hover: hover), (pointer: fine){
+  html:not([data-fls-touch]) .header__user:hover {
+    border-color: var(--green-color);
+    background-color: var(--yellow-color);
+    color: var(--green-color);
+  }
+  html:not([data-fls-touch]) .header__button:hover {
+    color: var(--yellow-color);
+    background-color: var(--green-color);
   }
 }
